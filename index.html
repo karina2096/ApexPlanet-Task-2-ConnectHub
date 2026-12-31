@@ -1,0 +1,120 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>ConnectHub - Contact & Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Website Header -->
+    <header>
+        <h1>ConnectHub</h1>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#contact">Contact</a>
+            <a href="#tasks">My Tasks</a>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-container">
+
+        <!-- Home Section -->
+        <section id="home">
+            <h2>Welcome to ConnectHub</h2>
+
+            <p>
+                Connect with us and manage your daily tasks
+                using our simple web application.
+            </p>
+        </section>
+
+        <!-- Contact Form Section -->
+        <section id="contact">
+            <h2>Contact Us</h2>
+
+            <form id="contactForm">
+
+                <label for="name">Full Name</label>
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Enter your name"
+                    required
+                >
+
+                <label for="email">Email Address</label>
+                <input
+                    type="email"
+                    id="email"
+                    placeholder="Enter your email"
+                    required
+                >
+
+                <label for="subject">Subject</label>
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Enter subject"
+                    required
+                >
+
+                <label for="message">Message</label>
+                <textarea
+                    id="message"
+                    placeholder="Write your message"
+                    required
+                ></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+        </section>
+
+
+        
+<!-- To-Do List Section -->
+<section id="tasks">
+
+    <h2>My Tasks</h2>
+
+    <p>Add and manage your daily tasks.</p>
+
+    <!-- Input for entering a task -->
+    <div class="task-input">
+
+        <input
+            type="text"
+            id="taskInput"
+            placeholder="Enter a new task"
+        >
+
+        <button id="addTaskBtn" type="button">
+            Add Task
+        </button>
+
+    </div>
+
+    <!-- List where tasks will appear -->
+    <ul id="taskList"></ul>
+
+</section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 ConnectHub. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

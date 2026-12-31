@@ -1,0 +1,307 @@
+
+
+/* Remove default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Main webpage styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f2;
+    color: #263b2d;
+    line-height: 1.6;
+}
+
+/* Header styling */
+header {
+    background-color: #1b4332;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+/* Navigation bar */
+
+/* Navigation using Flexbox */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 16px;
+}
+
+nav a:hover {
+    color: #b7e4c7;
+    text-decoration: underline;
+}
+
+/* Main content area */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Main layout using CSS Grid */
+.main-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* Make the task section occupy full width */
+#tasks {
+    grid-column: 1 / -1;
+}
+
+
+/* All sections */
+section {
+    background-color: white;
+    padding: 30px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* Section headings */
+h2 {
+    color: #2d6a4f;
+    margin-bottom: 15px;
+}
+
+/* Paragraph styling */
+p {
+    margin-bottom: 15px;
+    font-size: 16px;
+}
+
+/* Contact form */
+form {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Form labels */
+label {
+    margin-top: 12px;
+    margin-bottom: 5px;
+    font-weight: bold;
+}
+
+/* Input fields and textarea */
+input,
+textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 15px;
+    outline: none;
+}
+
+/* Focus effect */
+input:focus,
+textarea:focus {
+    border-color: #2d6a4f;
+    box-shadow: 0 0 5px rgba(45, 106, 79, 0.3);
+}
+
+/* Message box */
+textarea {
+    min-height: 120px;
+    resize: vertical;
+}
+
+/* Buttons */
+button {
+    background-color: #2d6a4f;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+/* Button hover effect */
+button:hover {
+    background-color: #1b4332;
+}
+
+/* Footer */
+footer {
+    background-color: #1b4332;
+    color: white;
+    text-align: center;
+    padding: 18px;
+}
+
+footer p {
+    margin: 0;
+}
+
+/* Responsive design for mobile devices */
+@media screen and (max-width: 600px) {
+
+    header h1 {
+        font-size: 25px;
+    }
+
+    nav a {
+        display: inline-block;
+        margin: 5px;
+        font-size: 14px;
+    }
+
+    main {
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    section {
+        padding: 20px;
+    }
+}
+
+/* Tablet and mobile responsive design */
+@media screen and (max-width: 768px) {
+
+    /* Change two columns into one */
+    .main-container {
+        grid-template-columns: 1fr;
+        padding: 12px;
+        margin: 15px auto;
+    }
+
+    /* Reset full-width grid placement */
+    #tasks {
+        grid-column: auto;
+    }
+
+    /* Navigation adjustments */
+    nav {
+        gap: 12px;
+    }
+
+    /* Reduce section spacing */
+    section {
+        padding: 20px;
+    }
+}
+
+/* Small mobile screens */
+@media screen and (max-width: 480px) {
+
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        font-size: 14px;
+        margin: 3px;
+    }
+
+    section {
+        padding: 15px;
+    }
+
+    input,
+    textarea,
+    button {
+        font-size: 14px;
+    }
+}
+
+/* To-Do List input area */
+.task-input {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+}
+
+/* Task input field */
+.task-input input {
+    flex: 1;
+}
+
+/* Add task button */
+.task-input button {
+    margin-top: 0;
+    white-space: nowrap;
+}
+
+/* Task list */
+#taskList {
+    list-style: none;
+    margin-top: 20px;
+}
+
+/* Individual task */
+#taskList li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    background-color: #f1f5f2;
+    padding: 12px;
+    margin-bottom: 10px;
+    border-radius: 7px;
+}
+
+/* Completed task */
+#taskList li.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+/* Task buttons */
+#taskList button {
+    margin-top: 0;
+    padding: 7px 12px;
+    font-size: 13px;
+}
+
+/* Delete button */
+.delete-btn {
+    background-color: #d62828;
+}
+
+/* Mobile responsive task input */
+@media screen and (max-width: 480px) {
+    .task-input {
+        flex-direction: column;
+    }
+
+    .task-input button {
+        width: 100%;
+    }
+
+    #taskList li {
+        flex-wrap: wrap;
+    }
+}
